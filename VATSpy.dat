@@ -249,7 +249,7 @@ Sierra Leone|GF|
 Singapore|WS|Radar
 Slovakia|LZ|Radar
 Slovenia|LJ|Radar
-Solomon Islands|AG|
+Solomon Islands|AG|Radio
 Somalia|HC|Radio
 South Africa|FA|Area
 South Korea|RK|Control
@@ -9987,6 +9987,7 @@ NVSU|Ulei|-16.333|168.283||NFFF|0
 NVSV|Valesdir|-16.796111|168.176944||NFFF|0
 NVSW|Walaha|-15.412|168.691||NFFF|0
 NVSX|South West Bay|-16.495|167.438||NFFF|0
+NVSY|Lopeni|-16.792230|168.369286||NFFF|0
 NVSZ|North West Santo (Lajmoli)|-14.881667|166.558056||NFFF|0
 NVVA|Aneityum|-20.249167|169.771389||NFFF|0
 NVVB|Aniwa|-19.24|169.605||NFFF|0
@@ -19658,7 +19659,7 @@ YBKE|Melbourne (Bourke) 128.2* (128.85)|ML-BKE|YBKE
 YBLA|Melbourne (Benalla) 132.2|ML-BLA|YBLA
 YBUR|Brisbane (Burnett) 123.0* (134.2)|BN-BUR|YBUR
 YCNK|Brisbane (Cessnock) 123.4* (130.9)|BN-CNK|YCNK
-YCOL|Brisbane Radio (Coral) 133.15* (124.65)|BN-COL|YCOL
+YCOL|Brisbane Radio (Coral) 124.625* (124.65)|BN-COL|YCOL
 YCVN|Brisbane (Carnarvon) 133.8* (125.9)|BN-CVN|YCVN
 YDAL|Melbourne (Dally) 124.8* (118.2)|ML-DAL|YDAL
 YDEN|Brisbane (Denman) 134.15* (130.9)|BN-DEN|YDEN

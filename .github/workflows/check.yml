@@ -37,6 +37,15 @@ jobs:
         shell: sh
         working-directory: ./scripts
         run: yarn validate-schema
+      - name: Generate FIRBoundaries.dat
+        working-directory: ./scripts
+        run: yarn export-boundaries
+      - name: Upload FIRBoundaries.dat
+        uses: actions/upload-artifact@v7
+        with:
+          path: FIRBoundaries.dat
+          archive: false
+          if-no-files-found: error
   validate-contributor:
     runs-on: ubuntu-latest
     steps:

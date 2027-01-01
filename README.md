@@ -2,6 +2,10 @@
 
 VAT-Spy is an Air Traffic and ATC Display client that was designed by Ross Carlson for the VATSIM Network. VAT-Spy can be obtained at [vatspy.rosscarlson.dev](https://vatspy.rosscarlson.dev/)
 
+## Modern data format (Open Map Data)
+
+A new data format is currently being discussed. [Learn more](https://github.com/vatsimnetwork/open-map-data)
+
 ## How Do I Submit Updates?
 
 Data updates are submitted by creating Pull Requests (PRs) directly to this GitHub repository. You can create a pull request at any time, but it won't be merged until you are an approved contributor or an approved contributor explicitly approves your changes within the PR. Please refer to the section below to learn how to gain contributor status or how to contribute as a non-approved user.
